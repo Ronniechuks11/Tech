@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f4f1e8">
+<title>Techperp — Shop Premium Phones, Laptops, Gaming & Audio</title>
+<meta name="description" content="Techperp: shop premium iPhones, Samsung phones, laptops, PlayStation, headphones and accessories.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+<div id="curtain"><img src="/static/img/logo.png" alt="Techperp"></div>
+
+<header class="nav" id="nav"><div class="inn">
+  <a href="#home" class="brand"><img src="/static/img/logo-s.png" alt="Techperp logo"><span>Tech<b>perp</b></span></a>
+  <nav class="links" id="links">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#products">Products</a><a href="#highlights">Highlights</a><a href="#why">Why Us</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+  </nav>
+  <a class="btn y cta wa-link" data-msg="Hello Techperp, I'd like to make an enquiry." href="#" target="_blank" rel="noopener">Chat on WhatsApp</a>
+  <button class="burger" id="burger" aria-label="Menu"><i></i><i></i><i></i></button>
+</div></header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hv"><video src="/static/vid/hero.mp4" poster="/static/vid/hero.jpg" autoplay muted loop playsinline preload="auto" aria-label="Techperp showcase video"></video></div>
+  <div class="inn wrap">
+    <div class="eyebrow rv">Techperp · Shop Premium</div>
+    <h1 class="split">Premium tech, <em>picked for you.</em></h1>
+    <p class="lead rv" style="--d:.5s">iPhones, Samsung, laptops, PlayStation and audio gear, all in one place. See what's in stock, then chat with us to get yours.</p>
+    <div class="btns rv" style="--d:.65s"><a href="#products" class="btn y">Shop products</a><a class="btn o wa-link" data-msg="Hello Techperp, I'd like to see what's in stock." href="#" target="_blank" rel="noopener">Chat on WhatsApp</a></div>
+    <div class="trust rv" style="--d:.8s"><span>Phones &amp; tablets</span><span>Laptops</span><span>Gaming</span><span>Audio</span></div>
+  </div>
+</section>
+
+<div class="marq" aria-hidden="true"><div class="t" id="marq"></div></div>
+<div class="ads" data-a="1"></div>
+
+
+<section class="pad light" id="about"><div class="wrap about">
+  <div class="ph rv l"><img src="/static/img/ps5-boxes.jpg" alt="PS5 Slim boxes in store" loading="lazy"><div class="badge">Shop premium</div></div>
+  <div class="rv r">
+    <div class="eyebrow">About Techperp</div>
+    <h2 class="h2 split" style="margin-top:.8rem">The tech you want, in one place.</h2>
+    <p>Techperp brings together the phones, laptops, consoles and audio gear people actually ask for. Walk in to see it, or message us and we'll show you what's available.</p>
+    <div class="pts">
+      <div><i>✓</i><span><b>Phones &amp; tablets:</b> iPhone, Samsung Galaxy and iPad.</span></div>
+      <div><i>✓</i><span><b>Laptops:</b> HP, Acer and Alienware for work, school and gaming.</span></div>
+      <div><i>✓</i><span><b>Gaming &amp; audio:</b> PlayStation, controllers, headphones and speakers.</span></div>
+    </div>
+    <a href="#contact" class="btn d">Visit or message us</a>
+  </div>
+</div></section>
+<div class="ads" data-a="2,3"></div>
+
+
+<section class="pad" id="collections"><div class="wrap">
+  <div class="sec-head"><div class="eyebrow rv">Collections</div><h2 class="h2 split" style="margin-top:.8rem">Shop by category</h2></div>
+  <div class="cols" id="cols"></div>
+</div></section>
+<div class="ads" data-a="4,5"></div>
+
+
+<section class="pad light" id="products"><div class="wrap">
+  <div class="sec-head"><div class="eyebrow rv">Products</div><h2 class="h2 split" style="margin-top:.8rem">What's in store</h2><p class="rv">Tap any item for details. Prices change often, so message us for today's price.</p></div>
+  <div class="tools rv"><div class="chips" id="chips"></div><input class="search" id="q" placeholder="Search products…" aria-label="Search products"></div>
+  <div class="grid" id="grid"></div>
+</div></section>
+<div class="ads" data-a="6,7"></div>
+
+
+<section class="pad" id="highlights"><div class="wrap">
+  <div class="sec-head"><div class="eyebrow rv">Highlights</div><h2 class="h2 split" style="margin-top:.8rem">Fresh in store</h2><p class="rv">A quick look at what just landed.</p></div>
+  <div class="reels" id="reels"></div>
+</div></section>
+<div class="ads" data-a="8,9"></div>
+
+
+<section class="pad light" id="why"><div class="wrap">
+  <div class="sec-head"><div class="eyebrow rv">Why Techperp</div><h2 class="h2 split" style="margin-top:.8rem">Why people shop with us</h2></div>
+  <div class="why" style="--c:#fff" id="whyg"></div>
+</div></section>
+<div class="ads" data-a="10,11"></div>
+
+
+<section class="pad" id="reviews"><div class="wrap">
+  <div class="sec-head"><div class="eyebrow rv">Customer reviews</div><h2 class="h2 split" style="margin-top:.8rem">What customers say</h2></div>
+  <div class="revs" id="revs"></div>
+  <form class="rform rv" id="rform">
+    <b style="font-family:var(--head);font-size:1.3rem">Shopped with us? Leave a review</b>
+    <div class="two"><input class="f" name="name" required placeholder="Your name"><select class="f" name="stars"><option value="5">★★★★★</option><option value="4">★★★★</option><option value="3">★★★</option><option value="2">★★</option><option value="1">★</option></select></div>
+    <textarea class="f" name="text" required placeholder="Tell us about your experience"></textarea>
+    <input name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;opacity:0">
+    <button class="btn y">Submit review</button>
+  </form>
+</div></section>
+<div class="ads" data-a="12"></div>
+
+
+<section class="pad light" id="faq"><div class="wrap">
+  <div class="sec-head"><div class="eyebrow rv">FAQ</div><h2 class="h2 split" style="margin-top:.8rem">Questions, answered</h2></div>
+  <div class="faq" id="faqs" style="--line:rgba(0,0,0,.12);--mute:#5f5c55"></div>
+</div></section>
+<div class="ads" data-a="13"></div>
+
+
+<section class="pad" id="contact"><div class="wrap contact">
+  <div class="rv l">
+    <div class="eyebrow">Contact</div>
+    <h2 class="h2 split" style="margin-top:.8rem">Let's get you sorted.</h2>
+    <p style="color:var(--mute);margin-top:1rem">Tell us what you're looking for and we'll reply on WhatsApp with availability and price.</p>
+    <div class="info" style="--lineD:rgba(255,255,255,.12)">
+      <div style="background:var(--panel);border-color:var(--line)"><i>W</i><span><small>WhatsApp</small><span id="phoneTxt">Tap “Chat on WhatsApp”</span></span></div>
+      <div style="background:var(--panel);border-color:var(--line)"><i>@</i><span><small>Instagram</small><a id="ig" target="_blank" rel="noopener" href="#"></a></span></div>
+      <div style="background:var(--panel);border-color:var(--line)"><i>⌖</i><span><small>Visit us</small><span id="addr"></span></span></div>
+    </div>
+  </div>
+  <form class="cform rv r" id="cform">
+    <input class="f" id="cn" placeholder="Your name" required>
+    <input class="f" id="cp" placeholder="Your phone number">
+    <select class="f" id="ci"><option>Phones</option><option>Tablets</option><option>Laptops</option><option>Gaming</option><option>Audio</option><option>Accessories</option></select>
+    <textarea class="f" id="cm" placeholder="What are you looking for? Model, colour, storage…"></textarea>
+    <input id="cw" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;opacity:0">
+    <a class="btn wa" id="csend" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 32 32"><path d="M16 3a13 13 0 00-11 19.8L3 29l6.4-2A13 13 0 1016 3zm5.900 18.700c-.3.8-1.500 1.500-2.100 1.500-.5.100-1.200.1-1.900-.1-.4-.1-1-.3-1.700-.6-3-1.300-5-4.300-5.100-4.500s-1.200-1.600-1.200-3 .8-2.200 1-2.500a1.100 1.100 0 01.8-.4h.6c.2 0 .5-.1.700.5l1 2.400c.1.200.1.400 0 .6l-.4.600-.5.600c-.2.200-.3.400-.1.700a8 8 0 002.400 2.900c.9.800 1.700 1 2 1.200.3.100.5.100.7-.1l.9-1.100c.2-.3.400-.2.700-.1l2 1c.3.100.5.200.6.300.1.200.1.800-.2 1.600z"/></svg>Send on WhatsApp</a>
+  </form>
+</div></section>
+<div class="ads" data-a="14"></div>
+</main>
+
+<footer><div class="wrap">
+  <div class="fg">
+    <div><a href="#home" class="brand" style="padding:0"><img src="/static/img/logo-s.png" alt="Techperp"><span>Tech<b>perp</b></span></a><p style="margin-top:1rem;max-width:300px">Shop premium phones, laptops, gaming and audio.</p></div>
+    <div><h4>Explore</h4><a href="#about">About</a><a href="#products">Products</a><a href="#highlights">Highlights</a><a href="#faq">FAQ</a></div>
+    <div><h4>Categories</h4><a href="#products" data-cat="Phones">Phones</a><a href="#products" data-cat="Laptops">Laptops</a><a href="#products" data-cat="Gaming">Gaming</a><a href="#products" data-cat="Audio">Audio</a></div>
+    <div><h4>Contact</h4><a class="wa-link" data-msg="Hello Techperp, I'd like to make an enquiry." href="#" target="_blank" rel="noopener">WhatsApp us</a><a id="igf" target="_blank" rel="noopener" href="#"></a><p id="addrf"></p></div>
+  </div>
+  <div class="copy"><span>© 2026 Techperp. All rights reserved.</span><span>Shop premium.</span><a href="#admin" id="admlink">Admin</a></div>
+</div></footer>
+
+<a class="wa-fab wa-link" data-msg="Hello Techperp, I'd like to make an enquiry." href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3a13 13 0 00-11 19.8L3 29l6.4-2A13 13 0 1016 3zm5.900 18.700c-.3.8-1.500 1.500-2.100 1.500-.5.100-1.200.1-1.900-.1-.4-.1-1-.3-1.700-.6-3-1.300-5-4.300-5.100-4.500s-1.200-1.600-1.200-3 .8-2.200 1-2.500a1.100 1.100 0 01.8-.4h.6c.2 0 .5-.1.700.5l1 2.400c.1.200.1.400 0 .6l-.4.600-.5.600c-.2.200-.3.400-.1.700a8 8 0 002.400 2.900c.9.800 1.700 1 2 1.200.3.100.5.100.7-.1l.9-1.100c.2-.3.400-.2.700-.1l2 1c.3.100.5.200.6.300.1.200.1.800-.2 1.600z"/></svg></a>
+<div class="modal" id="modal"><div class="mbox" id="mbox"></div></div>
+<div class="toast" id="toast"></div>
+<script src="/static/js/data.js"></script>
+<script src="/static/js/track.js"></script>
+<script src="/static/js/app.js"></script>
+<script src="/static/js/admin.js"></script>
+</body>
+</html>
